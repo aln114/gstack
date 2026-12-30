@@ -12,7 +12,7 @@ _Facts as of December 30, 2026. "Tested" and "not tested" are stated where it ma
 
 #### 1. Project Overview & Goal
 
-The project gets gstack working on my Windows computer and explains it in a beginner guide that I can share with other new people. gstack (https://github.com/garrytan/gstack) is a free, MIT-licensed set of commands ("skills") for AI coding agents, made by Garry Tan. It gives a beginner a routine for shaping an idea, reviewing code and opening a pull request. **No application of our own has been built, and no repository of our own was created in this project.**
+The project gets gstack working on my Windows computer and explains it in a beginner guide that I can share with other new people. gstack (https://github.com/garrytan/gstack) is a free, MIT-licensed set of commands ("skills") for AI coding agents, made by Garry Tan. It gives a beginner a routine for shaping an idea, reviewing code and opening a pull request. **No application of our own has been built.** Our own repository, https://github.com/aln114/gstack, holds only documents: this handoff, the guide and a README.
 
 #### 2. Tech Stack & Architecture
 
